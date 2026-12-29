@@ -29,7 +29,7 @@
         "@tailwindcss/vite": "^4.3.3",
         "svelte": "^5.0.0",
         "tailwindcss": "^4.3.3",
-        "typescript": "^5.9.3",
+        "typescript": "^6.0.3",
         "vite": "npm:@voidzero-dev/vite-plus-core@8.4.4001"
     },
     "devDependencies": {
